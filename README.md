@@ -1,61 +1,92 @@
-# Secure File Transfer System
+# Secure File Transfer System Using Java
 
 ## Overview
-A Java-based secure file transfer system that uses AES encryption to protect files during transmission.
+
+A Java-based Secure File Transfer System that enables file transmission between a client and server using AES encryption. The project focuses on protecting file data during transfer and maintaining transfer records using an SQLite database.
 
 ## Features
-- AES encryption and decryption
-- Secure client-server communication
-- SQLite database logging
-- File transfer tracking
-- Data confidentiality using AES encryption
-- Secure file transmission between client and server
-- Database-based transfer log management
+
+- AES-based file encryption and decryption
+- Client-server communication using Java Socket Programming
+- File selection and transfer
+- SQLite database integration
+- File transfer logging and tracking
+- Graphical User Interface using Java Swing
+- SHA-256 hash generation for file records
 
 ## Technologies Used
-- Java
-- AES Cryptography
-- SQLite
-- Java Socket Programming
+
+- **Programming Language:** Java
+- **GUI:** Java Swing
+- **Encryption:** AES Cryptography
+- **Networking:** Java Socket Programming
+- **Database:** SQLite
+- **Database Connectivity:** JDBC
+- **Hashing:** SHA-256
 
 ## Project Structure
-- AESU.java
-- SecureClient.java
-- SecureServer.java
-- DatabaseManager.java
 
-## Usage
-1. Start the server
-2. Connect the client
-3. Select a file to transfer
-4. Transfer the file securely
+```text
+Secure-File-Transfer-System/
+│
+├── AESUtil.java
+├── SecureClient.java
+├── SecureServer.java
+├── SecretDataPacket.java
+├── DatabaseManager.java
+│
+├── sqlite-jdbc-3.51.0.0.jar
+├── transfer_logs.db
+├── README.md
+└── .gitignore
+```
 
-## Future Improvements
-- Improved user interface
-- Enhanced security features
-- Better error handling
+## How It Works
 
-## Workflow
-1. Client selects a file
-2. File is encrypted
-3. Data is transferred to the server
-4. Server receives the encrypted file
-5. File is decrypted for authorized use
-
-## Author
-Akshay Kumar
-Java Developer and Computer Applications Student
-
-## License
-This project is intended for educational and learning purposes.
-
-## Contributing
-Suggestions and improvements are welcome for enhancing the project.
-
-## Project Purpose
-The purpose of this project is to provide a simple and secure method for transferring files using encryption techniques in Java.
+1. The server application is started.
+2. The client connects to the server.
+3. The sender selects a file for transfer.
+4. The selected file is encrypted using AES.
+5. Encrypted data is transmitted through socket communication.
+6. The server receives and decrypts the file.
+7. File transfer information is recorded in the SQLite database.
 
 ## Requirements
-- Java 8 or above
+
+- Java Development Kit (JDK)
+- Java Swing
 - SQLite Database
 - SQLite JDBC Driver
+- Windows, Linux or another Java-supported operating system
+
+## How to Run
+
+1. Install the JDK on your system.
+2. Download or clone this repository.
+3. Make sure the SQLite JDBC driver is available in the Java classpath.
+4. Compile the Java source files.
+5. Start the server application.
+6. Run the client application.
+7. Select a file and initiate the transfer.
+
+## Future Improvements
+
+- Improved user interface
+- Enhanced encryption and security
+- Better error handling
+- Improved file validation
+- Additional file transfer management features
+
+## Project Purpose
+
+The purpose of this project is to understand Java application development, socket programming, file handling, database connectivity and cryptography through a practical secure file transfer application.
+
+## Author
+
+**Akshay Kumar**
+
+Java Developer | Computer Applications Student
+
+## License
+
+This project is developed for educational and learning purposes.
